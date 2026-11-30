@@ -36,7 +36,7 @@ hot = ala[ala["ddG"] >= CUTOFF].copy()
 hot_positions = set(hot["position"])
 ddg_of = dict(zip(hot["position"], hot["ddG"]))
 print(f"Hotspot cutoff: ddG >= {CUTOFF}  ->  {len(hot_positions)} hotspot residues")
-print(f"Neighbour distance: closest heavy atoms within {DIST} Angstrom")
+print(f"Neighbour distance: Ca-Ca distance within {DIST} Angstrom")
 
 # ---- gather Ca coordinates per hotspot residue (chain A) ------------------
 chain = PDBParser(QUIET=True).get_structure("p", str(PDB))[0][CHAIN]

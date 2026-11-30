@@ -117,8 +117,8 @@ chain A file in `structure/` (2OCJ, 2XWR, 1TUP from the RCSB PDB).
 If you use this code, please cite the archived release rather than the live repository:
 
 > Ouni, S. (2026). *Assessing the Validity of 3D Structural Patches for the Classification of
-> Point Mutations: A Case Study on the TP53 DNA-Binding Domain* [Software]. Zenodo.
-> https://doi.org/10.5281/zenodo.24255701
+> Point Mutations: A Case Study on the TP53 DNA-Binding Domain* (v2.0.0) [Software]. Zenodo.
+> https://doi.org/10.5281/zenodo.24354119
 
 ## License
 
